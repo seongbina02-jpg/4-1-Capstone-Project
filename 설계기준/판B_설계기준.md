@@ -65,6 +65,9 @@
 | [Ümütlü 외 (2019)](https://www.extrica.com/article/20337), *Effect of inner stiffeners on vibration and noise levels of gearbox housing without changing the mass* | 알루미늄 감속기 하우징 3종을 약 5.2 kg으로 맞춰 실험했다. 기준은 리브 없는 기본형이고, 벽 두께를 바꿔 질량을 맞췄다 | 본문 |
 | [Farshi 외 (2023)](https://pub.dega-akustik.de/DAGA_2023/data/articles/000212.pdf), *Numerical Study of Noise and Vibration Behaviour of Lightweight Gearbox Housing* | 리브를 뺀 하우징과 벽을 얇게 한 하우징을 모두 2.230 kg으로 맞춰 해석했다 | 본문 |
 | [Inoue 외 (1993)](https://doi.org/10.1115/1.2919247), *Optimum Design of a Gearbox for Low Vibration* | 무게를 일정하게 두고 두께 분포를 바꿔 진동을 최소화했다 | 초록만 |
+| [Inoue 외 (2002)](https://doi.org/10.1115/1.1480817), *Optimum Stiffener Layout for the Reduction of Vibration and Noise of Gearbox Housing* | 최적 리브는 힘이 들어오는 점과 고정점을 잇는 선을 따라 놓였다. 방사형 리브를 고른 근거 | 초록만 |
+
+자세한 수치와 인용문은 [판 B 알루미늄 안의 설계 근거](../레퍼런스/판B-알루미늄_설계근거.md)에 있다.
 
 - 평판 한 장과 리브 판을 같은 질량으로 비교한 감속기 논문은 아직 찾지 못했다.
 - Ümütlü 외의 결과에서 cross형(리브 추가)은 진동이 줄었지만 소음은 기본형보다 컸다.

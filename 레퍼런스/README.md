@@ -43,3 +43,12 @@
 | [KHK KHG 헬리컬 기어 규격과 가격](https://catalog.khkgears.us/viewitems/helical-gears/ground-helical-gears-khg) | 기어 제원(모듈 1.5, 비틀림각 21.5°)과 예산 |
 | [아이오닉 일렉트릭 제원](https://www.hyundai.news/newsroom/dam/eu/uk/20190808_all-new_ioniq/Hyundai_IONIQ_Electric_Technical_Data.pdf) | 감속비 7.412 (우리 장치 7.5) |
 | [현대트랜시스 카탈로그](https://www.hyundai-transys.com/resources/upload/en/product/Powertrain.pdf) | 전기차 감속기 구성 |
+
+## 6. 판 B 알루미늄 안의 근거
+[설계기준/판B_설계기준.md](../설계기준/판B_설계기준.md)에서 쓴 근거를 인용문, 수치, 확인 범위와 함께 정리했다.
+
+| 파일 | 내용 |
+|---|---|
+| [판B-알루미늄_설계근거.md](판B-알루미늄_설계근거.md) | 설계 결정마다 어떤 근거가 있는지, 338 g 계산 내역 |
+| [판B-알루미늄_논문.md](판B-알루미늄_논문.md) | 같은 질량 비교와 리브 배치 논문 4편 |
+| [판B-알루미늄_제조사자료.md](판B-알루미늄_제조사자료.md) | 재료 물성, 벽 두께, 기어·베어링·모터·브레이크 사양 |
